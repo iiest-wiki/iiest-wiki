@@ -9690,6 +9690,24 @@
    "structures": []
   },
   {
+   "name": "School of Community Science and Technology",
+   "group": "Schools",
+   "slug": "content/schoolcommunitysc",
+   "page": "https://www.iiests.ac.in/en/content/schoolcommunitysc",
+   "docs": [
+    {
+     "title": "Complete NEP 2020 Syllabus",
+     "url": "https://data.iiests.ac.in/cloud/2026/12/20261207_96739_socsat-nep-syllabus.pdf",
+     "programme": "M.Sc",
+     "level": "pg",
+     "nep": true,
+     "broken": false,
+     "context": "1 M.Sc. in Food Processing and Nutrition Science 2 yr"
+    }
+   ],
+   "structures": []
+  },
+  {
    "name": "School of Mechatronics and Robotics",
    "group": "Schools",
    "slug": "content/robot",

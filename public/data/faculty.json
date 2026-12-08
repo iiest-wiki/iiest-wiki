@@ -52,23 +52,6 @@
    "courses": []
   },
   {
-   "id": 725,
-   "name": "Dr. Hari Prasad Sharma",
-   "kind": "officer",
-   "department": "",
-   "designation": "Librarian / Officer-in-Charge of Stores and Purchase",
-   "role": "",
-   "email": "librarian@iiests.ac.in",
-   "email_alt": "",
-   "phone": "91-9007724030",
-   "voip": "",
-   "photo": "https://data.iiests.ac.in/uploads/faculty/faculty_69a00dade3a313.25324233.jpg",
-   "scholar": "",
-   "profile": "",
-   "bio": "(Acting) Officer-in-Charge of Stores and Purchase 91-9007724030(M)",
-   "courses": []
-  },
-  {
    "id": 2454,
    "name": "Dr. Nirmalya Kumar Bhattacharyya",
    "kind": "officer",
@@ -733,7 +716,7 @@
   },
   {
    "id": 294,
-   "name": "Arup Sarkar",
+   "name": "Arup Sarkar- Superannuated in June 2026",
    "kind": "faculty",
    "department": "Architecture and Planning",
    "designation": "Professor",
@@ -744,7 +727,7 @@
    "voip": "033 2668 4561 to 63 (Ext. 415)",
    "photo": "https://data.iiests.ac.in/uploads/faculty/5f1ec8bb7f940Dr.Arup.Sarkar.jpg",
    "scholar": "",
-   "profile": "https://www.iiests.ac.in/en/faculty/arupsarkar-294",
+   "profile": "https://www.iiests.ac.in/en/faculty/arupsarkarsuperannuatedinjune2026-294",
    "bio": "",
    "courses": []
   },
@@ -3939,23 +3922,6 @@
    ]
   },
   {
-   "id": 922,
-   "name": "Dibeyndu Pal",
-   "kind": "staff",
-   "department": "Electronics and Telecommunication Engineering",
-   "designation": "Senior Mechanic Gr.-II",
-   "role": "",
-   "email": "paul.dibyendu@rediffmail.com",
-   "email_alt": "",
-   "phone": "",
-   "voip": "",
-   "photo": "https://data.iiests.ac.in/uploads/faculty/5f91d1070a97fstaff pic.jpg",
-   "scholar": "",
-   "profile": "https://www.iiests.ac.in/en/faculty/dibeyndupal-922",
-   "bio": "",
-   "courses": []
-  },
-  {
    "id": 761,
    "name": "Manas Rakshit",
    "kind": "faculty",
@@ -4076,23 +4042,6 @@
    "photo": "https://data.iiests.ac.in/uploads/faculty/5f91d196520f9staff pic.jpg",
    "scholar": "",
    "profile": "https://www.iiests.ac.in/en/faculty/pradipmistry-955",
-   "bio": "",
-   "courses": []
-  },
-  {
-   "id": 833,
-   "name": "Rajat Mukhopadhyay",
-   "kind": "staff",
-   "department": "Electronics and Telecommunication Engineering",
-   "designation": "Technical Assistant (Selection Grade-I)",
-   "role": "",
-   "email": "mukherjeera.2009@rediffmail.com",
-   "email_alt": "",
-   "phone": "",
-   "voip": "",
-   "photo": "",
-   "scholar": "",
-   "profile": "https://www.iiests.ac.in/en/faculty/rajatmukhopadhyay-833",
    "bio": "",
    "courses": []
   },
@@ -5829,9 +5778,9 @@
    "designation": "Assistant Professor",
    "role": "",
    "email": "snehasish@mech.iiests.ac.in",
-   "email_alt": "bhattacharjeesnehasish@gmail.com",
+   "email_alt": "snehasish.mech@faculty.iiests.ac.in",
    "phone": "9874020386",
-   "voip": "+91 33 2668 4561-4, Ext.-288",
+   "voip": "3217",
    "photo": "https://data.iiests.ac.in/uploads/faculty/651ed50025fc4Sneha_passport1.jpg",
    "scholar": "",
    "profile": "https://www.iiests.ac.in/en/faculty/snehasishbhattacharjee-1301",
@@ -7501,7 +7450,6 @@
   "Jr. Darwan",
   "Junior Assistant",
   "Lab. Attendant",
-  "Librarian / Officer-in-Charge of Stores and Purchase",
   "MTS (Junior Peon)",
   "Office Assistant",
   "Office Assistant (Contractual)",
@@ -7538,8 +7486,8 @@
  ],
  "counts": {
   "faculty": 277,
-  "staff": 86,
-  "officer": 16
+  "staff": 84,
+  "officer": 15
  },
  "unmatched_professors": [
   "Chirosree Dolui",
