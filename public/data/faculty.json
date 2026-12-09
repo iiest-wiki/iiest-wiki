@@ -2219,7 +2219,7 @@
    "email_alt": "manas.cs@faculty.iiests.ac.in",
    "phone": "9830043230",
    "voip": "+91-33-26684561/62/63 Ext.",
-   "photo": "https://data.iiests.ac.in/uploads/faculty/cst_mhira.jpg",
+   "photo": "https://data.iiests.ac.in/uploads/faculty/faculty_6b191f1b783982.02248384.jpg",
    "scholar": "",
    "profile": "https://www.iiests.ac.in/en/faculty/manashira-759",
    "bio": "",
@@ -3176,8 +3176,8 @@
    "department": "Electrical Engineering",
    "designation": "Assistant Professor",
    "role": "",
-   "email": "mousumi@ee.iiests.ac.in",
-   "email_alt": "mousumi.ee@faculty.iiests.ac.in",
+   "email": "mousumi.ee@faculty.iiests.ac.in",
+   "email_alt": "mousumi@ee.iiests.ac.in",
    "phone": "8879048551",
    "voip": "",
    "photo": "https://data.iiests.ac.in/uploads/faculty/64f09d6480f67p1.jpg",
@@ -3439,23 +3439,6 @@
    "scholar": "",
    "profile": "https://www.iiests.ac.in/en/faculty/roshnimaiti-1085",
    "bio": "<p><span style=\"font-size:14px\">Dr. Roshni Maiti received her Bachelor of Technology (B.Tech) Degree in Electrical Engineering (EE) from West Bengal University of Technology (WBUT), Kolkata, in 2012, Master of Technology (M.Tech) Degree in Electrical Engineering (EE) from University of Calcutta, Kolkata, in 2014 and Ph.D. degree in Electrical Engineering (EE) with specialization Control System from University of Calcutta, Kolkata, in 2021. She served as Faculty member of Motilal Nehru National Institute of Technology (MNNIT or NIT Allahabad) in 2022. She worked as Post-Doctoral Fellow in Indian Institute of Technology, Kanpur in 2023. She has joined this institute (IIEST, Shibpur) In August, 2023 as Assistant Professor. Her research interest includes Adaptive controller design, Optimization, Fuzzy control, Robotics, SLAM, ROS etc.</span></p>",
-   "courses": []
-  },
-  {
-   "id": 1110,
-   "name": "Sagar Bhowmick",
-   "kind": "staff",
-   "department": "Electrical Engineering",
-   "designation": "Technical Assistant",
-   "role": "",
-   "email": "sagarbhowmick2014@gmail.com",
-   "email_alt": "",
-   "phone": "8296436157",
-   "voip": "",
-   "photo": "https://data.iiests.ac.in/uploads/faculty/5fca1743a807dPhoto_sagar.jpg",
-   "scholar": "",
-   "profile": "https://www.iiests.ac.in/en/faculty/sagarbhowmick-1110",
-   "bio": "",
    "courses": []
   },
   {
@@ -5763,8 +5746,8 @@
    "email": "shy@mech.iiests.ac.in",
    "email_alt": "shychat@gmail.com",
    "phone": "+91 98365 96135",
-   "voip": "2668 4561-4564 (Ext. 802/279)",
-   "photo": "https://data.iiests.ac.in/uploads/faculty/me-faculty_shyamal-chatterjee.jpg",
+   "voip": "2668 4561-4564 (Ext. 3216)",
+   "photo": "https://data.iiests.ac.in/uploads/faculty/faculty_6b191bca0f1472.04227924.JPG",
    "scholar": "",
    "profile": "https://www.iiests.ac.in/en/faculty/shyamalchatterjee-1271",
    "bio": "",
@@ -7486,7 +7469,7 @@
  ],
  "counts": {
   "faculty": 277,
-  "staff": 84,
+  "staff": 83,
   "officer": 15
  },
  "unmatched_professors": [

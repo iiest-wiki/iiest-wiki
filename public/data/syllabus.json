@@ -9669,22 +9669,40 @@
    "page": "https://www.iiests.ac.in/en/content/physics",
    "docs": [
     {
-     "title": "Detailed Course Structure",
-     "url": "https://data.iiests.ac.in/cloud/2026/08/20260828_10448_syllabus-msc-physics-may-2025pdf.pdf",
+     "title": "BS-MS Course Structure and Syllabus (PDF)",
+     "url": "https://data.iiests.ac.in/cloud/2026/12/20261208_89316_bs-ms-in-physics-syllabus.pdf",
      "programme": "M.Sc",
      "level": "pg",
      "nep": false,
      "broken": false,
-     "context": "2. Master of Science (M. Sc.)"
+     "context": "Sr. No. Program Title Duration Details 1 BS-MS in Physics 5 years BS-MS Course Structure and Syllabus (PDF) 2 MSc in Physics 2 years MSc in Physics- Structure and Syllabus (PDF) 3 PhD 5 years PhD coursework in Physics- Syllabus (PDF)"
     },
     {
-     "title": "Detailed Course Structure and Syllabus (Pdf)",
-     "url": "https://data.iiests.ac.in/cloud/2026/08/20260828_35962_bsms-physics-from-websitepdf.pdf",
-     "programme": "Other",
-     "level": "other",
+     "title": "BTech Courses from Physics Department- Syllabus (PDF)",
+     "url": "https://data.iiests.ac.in/cloud/2026/12/20261208_12117_physics-course-in-btech.pdf",
+     "programme": "M.Sc",
+     "level": "pg",
      "nep": false,
      "broken": false,
-     "context": "Academic Programs:"
+     "context": "Sr. No. Program Title Duration Details 1 BS-MS in Physics 5 years BS-MS Course Structure and Syllabus (PDF) 2 MSc in Physics 2 years MSc in Physics- Structure and Syllabus (PDF) 3 PhD 5 years PhD coursework in Physics- Syllabus (PDF)"
+    },
+    {
+     "title": "MSc in Physics- Structure and Syllabus (PDF)",
+     "url": "https://data.iiests.ac.in/cloud/2026/12/20261208_96298_physics-2-years-msc-syllabus.pdf",
+     "programme": "M.Sc",
+     "level": "pg",
+     "nep": false,
+     "broken": false,
+     "context": "2 MSc in Physics 2 years"
+    },
+    {
+     "title": "PhD coursework in Physics- Syllabus (PDF)",
+     "url": "https://data.iiests.ac.in/cloud/2026/12/20261208_81666_phd-coursework-syllabus.pdf",
+     "programme": "Ph.D",
+     "level": "phd",
+     "nep": false,
+     "broken": false,
+     "context": "3 PhD 5 years"
     }
    ],
    "structures": []
