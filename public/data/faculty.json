@@ -5108,23 +5108,6 @@
    "courses": []
   },
   {
-   "id": 594,
-   "name": "Guruprasad Samanta",
-   "kind": "faculty",
-   "department": "Mathematics",
-   "designation": "Professor",
-   "role": "",
-   "email": "gpsamanta@math.iiests.ac.in",
-   "email_alt": "g_p_samanta@yahoo.co.uk",
-   "phone": "9433360789",
-   "voip": "+91 - 33 - 26684561/62/63",
-   "photo": "https://data.iiests.ac.in/uploads/faculty/13.jpg",
-   "scholar": "https://scholar.google.co.in/citations?user=x7R3_bwAAAAJ",
-   "profile": "https://www.iiests.ac.in/en/faculty/guruprasadsamanta-594",
-   "bio": "Mathematical Biology, Operations Research, Statistical Modelling, Non-linear Dynamics",
-   "courses": []
-  },
-  {
    "id": 648,
    "name": "Jayita Chatterjee",
    "kind": "staff",
@@ -5214,7 +5197,7 @@
    "name": "Sarita Ojha",
    "kind": "faculty",
    "department": "Mathematics",
-   "designation": "Assistant Professor GR-II",
+   "designation": "Assistant Professor",
    "role": "",
    "email": "sarita@math.iiests.ac.in",
    "email_alt": "sarita.math@faculty.iiests.ac.in",
@@ -7468,7 +7451,7 @@
   "Visiting Professor"
  ],
  "counts": {
-  "faculty": 277,
+  "faculty": 276,
   "staff": 83,
   "officer": 15
  },
