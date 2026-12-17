@@ -1004,23 +1004,6 @@
    "courses": []
   },
   {
-   "id": 596,
-   "name": "Subhadip Chakraborty",
-   "kind": "faculty",
-   "department": "Center of Healthcare Science and Technology",
-   "designation": "Temporary Faculty",
-   "role": "",
-   "email": "guest3_chest@faculty.iiests.ac.in",
-   "email_alt": "subhadip1310@gmail.com",
-   "phone": "9830887841",
-   "voip": "",
-   "photo": "https://data.iiests.ac.in/uploads/faculty/6569a4f0c5036image_sc.jpg",
-   "scholar": "",
-   "profile": "https://www.iiests.ac.in/en/faculty/subhadipchakraborty-596",
-   "bio": "<p style=\"text-align: justify;\"><span style=\"color:#2c3e50\"><span style=\"font-size:16px\"><span style=\"font-family:Georgia,serif\">Dr. Subhadip Chakraborty is a dedicated researcher and educator in the field of Experimental Biophysics and Bioelectronics. He earned his Ph.D. as a DST INSPIRE Fellow from the Department of Electronic Science, University of Calcutta, under the mentorship of Prof. Sanatan Chattopadhyay and Prof. Anupam Karmakar. Prior to this, he completed his M.Sc. in Physics with a specialization in Electronics from Banaras Hindu University and obtained his undergraduate degree in Physics (Honours) from A.B.N. Seal College, University of North Bengal.</span></span></span></p> <p style=\"text-align: justify;\"><span style=\"color:#2c3e50\"><span style=\"font-size:16px\"><span style=\"font-family:Georgia,serif\">Following his doctoral work, Dr. Chakraborty served as a Postdoctoral Research Associate at the S.N. Bose National Centre for Basic Sciences, working with Prof. Rajib K. Mitra, extensively investigating spectroscopic features of biomolecules (primarily at the GHz-THz-IR regime). Currently, he is associated with the Centre for Healthcare Science and Technology at IIEST Shibpur, where he actively contributes to interdisciplinary research and teaching.</span></span></span></p> <p style=\"text-align: justify;\"><span style=\"color:#2c3e50\"><span style=\"font-size:16px\"><span style=\"font-family:Georgia,serif\">Dr. Chakraborty’s research focuses on the interface of physics, electronics, and biology, with an emphasis on developing innovative biomedical electronic sensors. He has authored numerous peer-reviewed articles in reputed international journals such as those published by ACS, Elsevier, AIP, Springer, and Wiley-VCH, alongside several conference papers. A frequent contributor and invited speaker at national and international conferences, he also serves as a reviewer for multiple scientific journals.</span></span></span></p> <p style=\"text-align: justify;\"><span style=\"color:#2c3e50\"><span style=\"font-size:16px\"><span style=\"font-family:Georgia,serif\">His involvement in nationally and internationally funded research projects highlights his commitment to creating impactful, socially relevant technologies. In recognition of his outstanding ability to communicate science to broader audiences, Dr. Chakraborty was honored with the prestigious <strong>DST AWSAR Award for Scientific Communication</strong>.</span></span></span></p>",
-   "courses": []
-  },
-  {
    "id": 180,
    "name": "Ajit Kumar Mahapatra",
    "kind": "faculty",
@@ -7451,7 +7434,7 @@
   "Visiting Professor"
  ],
  "counts": {
-  "faculty": 276,
+  "faculty": 275,
   "staff": 83,
   "officer": 15
  },
