@@ -2692,7 +2692,7 @@
    "page": "https://www.iiests.ac.in/en/content/computerscience",
    "docs": [
     {
-     "title": "📄 Course Structure (Old) ↗",
+     "title": "📄 Course Structure ↗",
      "url": "https://data.iiests.ac.in/cloud/2026/04/20260413_28988_new-btechcoursestructure-final-july-20201pdf.pdf",
      "programme": "B.Tech",
      "level": "ug",
@@ -2701,8 +2701,8 @@
      "context": "B.Tech in Computer Science & Technology"
     },
     {
-     "title": "📖 Syllabus (Old) ↗",
-     "url": "https://data.iiests.ac.in/cloud/2026/04/20260413_78457_syllabus-btech-cst-345678-sem-final-july-20201pdf.pdf",
+     "title": "📖 Syllabus (up to 4th sem) ↗",
+     "url": "https://data.iiests.ac.in/cloud/2026/07/20260723_32980_ug-course-structure-upto-4th.pdf",
      "programme": "B.Tech",
      "level": "ug",
      "nep": false,
@@ -2711,7 +2711,25 @@
     },
     {
      "title": "📄 Course Structure ↗",
-     "url": "https://data.iiests.ac.in/cloud/2026/04/20260413_83769_cst-mtech-course-structure-2019pdf.pdf",
+     "url": "https://data.iiests.ac.in/cloud/2026/12/20261223_77262_mtech-cse-course-structure.pdf",
+     "programme": "M.Tech",
+     "level": "pg",
+     "nep": false,
+     "broken": false,
+     "context": "M.Tech in Computer Science & Technology"
+    },
+    {
+     "title": "📄 Course Structure ↗",
+     "url": "https://data.iiests.ac.in/cloud/2026/12/20261223_15818_mtech-aiml-course-structure.pdf",
+     "programme": "M.Tech",
+     "level": "pg",
+     "nep": false,
+     "broken": false,
+     "context": "M.Tech in Artifical Intelligence & Machine Learning"
+    },
+    {
+     "title": "📖 Syllabus ↗",
+     "url": "https://data.iiests.ac.in/cloud/2026/07/20260716_72264_m-tech-in-cse-with-codes.pdf",
      "programme": "M.Tech",
      "level": "pg",
      "nep": false,
@@ -2720,12 +2738,12 @@
     },
     {
      "title": "📖 Syllabus ↗",
-     "url": "https://data.iiests.ac.in/cloud/2026/04/20260413_97745_cst-mtech-syllabi-2019pdf.pdf",
+     "url": "https://data.iiests.ac.in/cloud/2026/07/20260716_93488_m-tech-in-ai-ml-with-codes.pdf",
      "programme": "M.Tech",
      "level": "pg",
      "nep": false,
      "broken": false,
-     "context": "M.Tech in Computer Science & Technology"
+     "context": "M.Tech in Artifical Intelligence & Machine Learning"
     }
    ],
    "structures": []
